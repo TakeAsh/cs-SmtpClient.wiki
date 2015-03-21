@@ -1,7 +1,7 @@
 # Simple SMTP Client
-- support Anonymous client
-- support SMTP Authentication
-- save Config
+- Anonymous client
+- SMTP Authentication
+- saving Config
 
 ## Caution
 - The password is stored NOT as encrypted but as plain text.  
